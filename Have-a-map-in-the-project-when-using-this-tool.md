@@ -1,0 +1,1 @@
+Some tools in the Data Assistant requires a map be present in the project and open while others do not. For best results, ensure your project contains a map and that it is loaded.  The map does not have to contain any layers for the Data Assistant tools to properly work.

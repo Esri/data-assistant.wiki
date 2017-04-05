@@ -1,0 +1,1 @@
+If you are using the Data Mapper with either or both your target and source pointing to a remote enterprise database, ensure you establish the connection first before you run the tool.  Do this by clicking on the database SDE connection to enable you are connected and can see your features.  Then proceed to run the Data Assistant tools.

@@ -4,16 +4,18 @@ The Data Assistant tools can be used with Windows Task Scheduler to update layer
 To update parcel data on a schedule, complete the following steps:
 
 1.Using ArcGIS Pro, open the Python window
-2.Type ‘Import arcpy’ into the command prompt
+2.Import ArcPy 
+
+    import arcpy
+
 3.Import a python toolbox from the Data Assistant tools by typing the following command
 
     arcpy.ImportToolbox("C:\\Users\\youuserprofile\\AppData\\Local\\Esri\\ArcGISPro\\AssemblyCache\\{28142961-b645-420f-    ba2a-72bcf8212558}\\GPTools\\DataLoadingAssistant.tbx")
-    <module 'dla'>
+    
 
 4.Specify your XML configuration file by typing the following command
     
     arcpy.dla.ReplaceData(r"C:\Users\youruserprofile\Documents\ArcGIS\Projects\MyProject\ReplaceData.xml")
-    <Result 'C:\\Data\\CommunityDatasets.gdb\\CommunityParcels\\CommunityParcels'>
 
 **Note** with the Append Data and the Replace data, you can specify multiple XML files, make sure to separate each XML file with “;”
 

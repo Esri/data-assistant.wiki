@@ -1,7 +1,8 @@
-1. If source data field has a default value set, it will not transfer if set to 'null'.  Workaround - use set value in the field mapper.
+1. **Data Mapper** If source data field has a default value set, it will not transfer if set to 'null'.  Workaround - use set value in the data mapper.
 
-2. If source and target databases have duplicate GlobalIDs (as a result of preserving GlobalIDs) may result in an error from the DBMS.  
+2. **Global IDs** If source and target databases have duplicate GlobalIDs (as a result of preserving GlobalIDs) may result in an error from the DBMS.  
 
 `Example from SQL Server: ERROR 000224: Cannot insert features - Underlying DBMS error [[Microsoft][ODBC Driver 13 for SQL Server][SQL Server]Cannot insert duplicate key row in object 'UNAdmin.SERVICEAREA' with unique index 'UUID_42'. The duplicate key value is (a664a9dc-6550-4778-a0c2-eb98c74d4c60).]`
 
-3. 
+3. **New File ** When using a feature service from the portal tab and adding it to the current map, you must select the sub-layer.
+

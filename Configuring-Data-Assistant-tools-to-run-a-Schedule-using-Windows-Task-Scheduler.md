@@ -11,6 +11,7 @@ To update parcel data on a schedule, complete the following steps:
     <module 'dla'>
 
 4.Specify your XML configuration file by typing the following command
+    
     arcpy.dla.ReplaceData(r"C:\Users\youruserprofile\Documents\ArcGIS\Projects\MyProject\ReplaceData.xml")
     <Result 'C:\\Data\\CommunityDatasets.gdb\\CommunityParcels\\CommunityParcels'>
 

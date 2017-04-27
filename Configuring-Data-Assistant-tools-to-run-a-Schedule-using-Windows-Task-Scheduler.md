@@ -10,7 +10,7 @@ To update parcel data on a schedule, complete the following steps:
 
 3.Import a python toolbox from the Data Assistant tools by typing the following command
 
-    arcpy.ImportToolbox("C:\\Users\\youuserprofile\\AppData\\Local\\Esri\\ArcGISPro\\AssemblyCache\\{28142961-b645-420f-    ba2a-72bcf8212558}\\GPTools\\DataLoadingAssistant.tbx")
+    arcpy.ImportToolbox(r"C:\Users\user\AppData\Local\Esri\ArcGISPro\AssemblyCache\{28142961-b645-420f-ba2a-               72bcf8212558}\GPTools\DataLoadingAssistant.tbx")
     
 
 4.Specify your XML configuration file by typing the following command

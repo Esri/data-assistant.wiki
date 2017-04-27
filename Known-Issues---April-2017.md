@@ -6,3 +6,5 @@
 
 3. **New File** When using a feature service from the portal tab and adding it to the current map, you must select the sub-layer.
 
+4. **AddinX** Doesn't work with the ArcGIS Pro dark theme.  
+

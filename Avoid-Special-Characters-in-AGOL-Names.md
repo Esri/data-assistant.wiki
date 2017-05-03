@@ -1,0 +1,2 @@
+Avoid special characters and spaces in Feature Service name. Especially FS made directly from AGOL which does not have as much validation.
+This fails because DA tries to make a database table from the FS.  Database tables have more restrictive naming convention that it adheres to.

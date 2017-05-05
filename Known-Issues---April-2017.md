@@ -10,3 +10,5 @@
 
 5. **Data Mapper** If the source is set to 'null', and the target has a default value for that field, DA will still map null over to the target. User will have to manually define after the process.
 
+6. **Data Mapper** If using Domain Map as the criteria, all domain values must be accounted for in the mapping, if not, a value must be provided in the 'Otherwise' textbox. Error will occur if failing to do so.
+

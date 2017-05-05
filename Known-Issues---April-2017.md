@@ -8,5 +8,5 @@
 
 4. **AddinX** Doesn't work with the ArcGIS Pro dark theme.  
 
-5. **Data Mapper** If the source is set to 'null', and the target has a default value for that field, DA will still map null over to the target. User will have to manually define as the process.
+5. **Data Mapper** If the source is set to 'null', and the target has a default value for that field, DA will still map null over to the target. User will have to manually define after the process.
 

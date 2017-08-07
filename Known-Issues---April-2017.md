@@ -12,3 +12,4 @@
 
 6. **Data Mapper** If using Domain Map as the criteria, all domain values must be accounted for in the mapping, if not, a value must be provided in the 'Otherwise' textbox. Error will occur if failing to do so.
 
+7.  **Layer file from TOC**  A layer file from the TOC stores the data source in the xml, so all stuff specified in the layer file is not honored
